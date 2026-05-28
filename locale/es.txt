@@ -1,0 +1,115 @@
+#: locale=es
+
+## Acción
+
+### URL
+LinkBehaviour_7A97EA32_6886_8361_41BC_F4DDC7C848E4.source = https://maps.app.goo.gl/GtB2rcwRKhWLLYr78
+
+## Media
+
+### Imágen
+imlevel_7543D722_6985_8108_41AA_E9EC41BAEAF3.url = media/popup_72DB0BD1_6986_8108_41D2_C63168F3E0DB_es_0_0.webp
+imlevel_7543E723_6985_8108_41D0_51CCFA95420E.url = media/popup_72DB0BD1_6986_8108_41D2_C63168F3E0DB_es_0_1.webp
+imlevel_75439723_6985_8108_41A4_BAC9A300EBD3.url = media/popup_72DB0BD1_6986_8108_41D2_C63168F3E0DB_es_0_2.webp
+imlevel_762A22C2_699D_830B_41B8_0DAD7A7A4905.url = media/popup_740B3654_699E_830E_41B3_DF192A394416_es_0_0.webp
+imlevel_762A12C2_699D_830B_41A5_EF4B993FED0B.url = media/popup_740B3654_699E_830E_41B3_DF192A394416_es_0_1.webp
+imlevel_762A02C2_699D_830B_41BA_6A783E172572.url = media/popup_740B3654_699E_830E_41B3_DF192A394416_es_0_2.webp
+imlevel_754E3825_6985_8F08_41C5_82599FE50B30.url = media/popup_7473B8A3_6985_8F08_41B6_3207B2954110_es_0_0.webp
+imlevel_75481825_6985_8F08_41DA_3AF2EF7769FD.url = media/popup_7473B8A3_6985_8F08_41B6_3207B2954110_es_0_1.webp
+imlevel_75482825_6985_8F08_41D0_EACE0228EF9B.url = media/popup_7473B8A3_6985_8F08_41B6_3207B2954110_es_0_2.webp
+imlevel_75218FCA_699E_811B_41CE_92BB2912D65D.url = media/popup_75058994_6982_810F_41BE_8B64F59D0D27_es_0_0.webp
+imlevel_75236FCA_699E_811B_41D3_3DA4766FF981.url = media/popup_75058994_6982_810F_41BE_8B64F59D0D27_es_0_1.webp
+imlevel_75238FCA_699E_811B_41B4_5B5AF0084571.url = media/popup_75058994_6982_810F_41BE_8B64F59D0D27_es_0_2.webp
+imlevel_753F5EB2_699E_830B_41C3_00223FE5E3A2.url = media/popup_754CDACA_6982_8318_41D6_7950DAC1D322_es_0_0.webp
+imlevel_753F4EB2_699E_830B_41D2_1D0FD92F0E27.url = media/popup_754CDACA_6982_8318_41D6_7950DAC1D322_es_0_1.webp
+imlevel_753F6EB2_699E_830B_41C6_FCAE5305DEB8.url = media/popup_754CDACA_6982_8318_41D6_7950DAC1D322_es_0_2.webp
+imlevel_762AC2B3_699D_830A_41C4_A6EEB91E3571.url = media/popup_75C2B761_699F_8109_41B8_71ACBCA82C58_es_0_0.webp
+imlevel_762BD2B3_699D_830A_41BF_585E4D34DB5C.url = media/popup_75C2B761_699F_8109_41B8_71ACBCA82C58_es_0_1.webp
+imlevel_762BC2B3_699D_830A_41CB_0E98941B88E6.url = media/popup_75C2B761_699F_8109_41B8_71ACBCA82C58_es_0_2.webp
+imlevel_7520EFEB_699E_811A_41B3_31FEEE50E38D.url = media/popup_75EAF3F1_699D_8109_41D5_A1EC22AD8A35_es_0_0.webp
+imlevel_7523FFEB_699E_811A_41CA_6F7FDE3EFE81.url = media/popup_75EAF3F1_699D_8109_41D5_A1EC22AD8A35_es_0_1.webp
+imlevel_7523EFEB_699E_811A_41CF_9CB417B28A32.url = media/popup_75EAF3F1_699D_8109_41D5_A1EC22AD8A35_es_0_2.webp
+imlevel_7520CFD9_699E_8139_41D1_AC5C3128626C.url = media/popup_75EF83F4_699D_810F_41CF_E41DC62960D3_es_0_0.webp
+imlevel_7520FFD9_699E_8139_41B1_81BE2279EF5A.url = media/popup_75EF83F4_699D_810F_41CF_E41DC62960D3_es_0_1.webp
+imlevel_7520EFD9_699E_8139_41D3_183ADDE159E5.url = media/popup_75EF83F4_699D_810F_41CF_E41DC62960D3_es_0_2.webp
+imlevel_449EB7B4_6985_8100_41D0_47112C873DA1.url = media/zoomImage_51F4EB4E_4078_68D9_4196_8A0CD6CF1326_es_0_0.jpg
+imlevel_449E97B4_6985_8100_41DA_024A88AA773E.url = media/zoomImage_51F4EB4E_4078_68D9_4196_8A0CD6CF1326_es_0_1.jpg
+
+### Popup Imágen
+
+### Título
+panorama_4E2CAF34_5E47_1080_418D_93F52B896982.label = Aula 13
+panorama_4E2F8AF1_5E47_1180_41CF_608655177D35.label = Cafetería
+panorama_4F32CD54_5E47_1080_41AE_11B83FF77A4B.label = Cine
+panorama_4E2F2479_5E47_3080_41D0_CD00A7C2383A.label = Cubo 1
+panorama_4E2CB5C5_5E47_3380_41C4_CA175B2BB051.label = Cubo 2
+panorama_4E2CE16D_5E47_1080_41AD_1BAEBC2A391E.label = Entrada
+panorama_4E2C8501_5E47_7080_41BD_281C19DF1460.label = Grabado 1
+panorama_4E2C8F16_5E47_1080_41D5_18F6C93F442A.label = Grabado 2
+album_6B4ECC28_5E45_10A1_41C0_D2C97A2A86E4_2.label = InfoUniversidad
+panorama_4E2FA586_5E47_F380_41CE_E12BF33F9D56.label = Informatica
+panorama_4E2C9C1B_5E47_3080_41C3_277C7ED5067F.label = Inicio
+panorama_4E2CDB84_5E47_7780_41C0_A99438E7A388.label = Laboratorio
+panorama_4E2FAC33_5E47_F080_41C7_70DAC0E33EAD.label = Pasillo 1
+panorama_4E2C8216_5E47_1080_41B0_72B49C44A7DE.label = Pasillo 2
+panorama_4E2CFE82_5E47_1180_41CE_8CECD8CC60C3.label = Pasillo Informatica
+panorama_4E2CCB1C_5E47_3080_41D3_C432BAD7BB7B.label = Pasillo Laboratorio
+panorama_4E2C92AF_5E47_1180_4187_09A0714D6771.label = Pasillo Laboratorio 2
+panorama_4E2CA81D_5E47_1080_41C7_9C31E3140981.label = Pasillo Pintura/Grabado
+panorama_4E2F68D4_5E47_1187_41AF_F74D9764CE52.label = Pasillo Pitura/Aula 13
+panorama_4E2CF89D_5E47_1180_41D0_F58C1CAF79FE.label = Pintura 1
+panorama_4E2FD28B_5E47_1180_41B5_A3AA6458AC23.label = Pintura 2
+panorama_4E2FC36D_5E47_3080_41D7_7474EA4481BE.label = Pintura 3
+photo_4CA54BC4_69BE_8102_4191_B2F1D57293B3.label = Uni2
+photo_4CA54BC4_69BE_8102_4191_B2F1D57293B3.label = Uni2
+album_4A30227F_698D_83FB_41C0_9F73AEE23FFD_2.label = Uni3
+album_4A30227F_698D_83FB_41C0_9F73AEE23FFD_3.label = Uni4
+album_4A30227F_698D_83FB_41C0_9F73AEE23FFD_4.label = Uni5
+album_4A30227F_698D_83FB_41C0_9F73AEE23FFD_5.label = Uni6
+photo_4FA215A6_69BE_8101_41D5_8A358EEFEF3F.label = Uni7
+photo_4FA215A6_69BE_8101_41D5_8A358EEFEF3F.label = Uni7
+album_6B4ECC28_5E45_10A1_41C0_D2C97A2A86E4_0.label = boton_01_info_roll
+album_6B4ECC28_5E45_10A1_41C0_D2C97A2A86E4_1.label = cap alcobendas
+album_4A30227F_698D_83FB_41C0_9F73AEE23FFD.label = Álbum de Fotos Uni1
+album_6B4ECC28_5E45_10A1_41C0_D2C97A2A86E4.label = Álbum de Fotos boton_01_info_roll
+
+## Skin
+
+### Imágen
+Image_4FAF50E3_4008_99D1_41C1_DF0DAE083B83.url = skin/Image_4FAF50E3_4008_99D1_41C1_DF0DAE083B83_es.png
+Image_4FF709A3_4008_A851_41C1_9978A4EE7FBC.url = skin/Image_4FF709A3_4008_A851_41C1_9978A4EE7FBC_es.png
+Image_5006B7E6_4008_67D3_41BC_6DD8E1FA9351.url = skin/Image_5006B7E6_4008_67D3_41BC_6DD8E1FA9351_es.png
+Image_500FA6D2_4009_F9F0_41C4_93BF60AB7B56.url = skin/Image_500FA6D2_4009_F9F0_41C4_93BF60AB7B56_es.png
+
+## Tour
+
+### Descripción
+
+### Título
+tour.name = Sin Título 3
+
+## Ventana
+
+### Cuerpo
+htmlText_70500EE0_6882_830F_41AB_B9005605D086.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:center;font-size:15px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:15px;font-family:'Sans Serif Collection';">Aula estándar donde se imparten diversos cursos.</SPAN></SPAN></DIV><DIV STYLE="text-align:left;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Sans Serif Collection';"/></SPAN></DIV><DIV STYLE="text-align:left;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Sans Serif Collection';"/></SPAN></DIV></BODY></HTML></div>
+htmlText_71D09E30_6886_8374_41B9_B57AC1F260EA.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:15px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:15px;font-family:'Sans Serif Collection';">  •  Fotografía con móvil</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:15px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:15px;font-family:'Sans Serif Collection';">  •  Edición de vídeo con DaVinci Resolve</SPAN></SPAN></DIV></BODY></HTML></div>
+htmlText_71AF6AFA_6882_80F6_41D8_79F1D900F15A.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:15px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:15px;font-family:'Sans Serif Collection';">  •  Informática fácil</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:15px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:15px;font-family:'Sans Serif Collection';">  •  Inteligencia Artificial para el día a día</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:15px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:15px;font-family:'Sans Serif Collection';">  •  Aprende a utilizar tu móvil</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:15px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:15px;font-family:'Sans Serif Collection';">  •  Excel a fondo</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:15px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:15px;font-family:'Sans Serif Collection';">  •  Aprende a realizar trámites por internet</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:15px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:15px;font-family:'Sans Serif Collection';">  •  Diseña imágenes y carteles con Canva</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:15px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:15px;font-family:'Sans Serif Collection';">  •  Revolución IA: Herramientras que transforman</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:15px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:15px;font-family:'Sans Serif Collection';">  </SPAN></SPAN></DIV></BODY></HTML></div>
+htmlText_715BDFCF_68BE_812A_41D9_355A7A55742F.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:15px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:15px;font-family:'Sans Serif Collection';"><B>  •  Formación no formal:  </B></SPAN><SPAN STYLE="font-size:15px;font-family:'Sans Serif Collection';">talleres de artes plásticas y cursos de idiomas.</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:15px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:15px;font-family:'Sans Serif Collection';"><B>  •  Formación informal:</B></SPAN><SPAN STYLE="font-size:15px;font-family:'Sans Serif Collection';"> actividad cultural y educativa.</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:15px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:15px;font-family:'Sans Serif Collection';"> </SPAN><SPAN STYLE="font-size:15px;font-family:'Sans Serif Collection';"><B> •  Formación formal:</B></SPAN><SPAN STYLE="font-size:15px;font-family:'Sans Serif Collection';"> enseñanzas básicas, preparación para secundaria y obtención del título de la ESO, para mayores de 18 años.</SPAN></SPAN></DIV></BODY></HTML></div>
+htmlText_746B6383_687E_810D_41CF_58B5CD37F45E.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:15px;font-family:'Sans Serif Collection';">Actuaciones que indirectamente generen efectos educativos. Exposiciones, ciclos de cine, conferencias, visitas y excursiones, repre</SPAN><SPAN STYLE="font-size:16px;font-family:'Sans Serif Collection';">sentaciones teatrales, bailes, talleres, etc.</SPAN></SPAN></DIV></BODY></HTML></div>
+htmlText_7175A18B_688D_8110_41CA_BAE2F5FDC39D.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:15px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:15px;font-family:'Sans Serif Collection';">En estos talleres se trabajarán distintas técnicas: óleo, acuarela, acrílico, carboncillo, creación digital, etc. También se verá dibujo, introducción a las formas, bodegones, etc.</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:15px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:15px;font-family:'Sans Serif Collection';">Además, se realizarán actividades complementarias, como visitas a museos, exposiciones, pintura al aire libre, conferencias y mesas redondas, proyecciones de películas y documentales.</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:15px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:15px;font-family:'Sans Serif Collection';">El material de pintura individual lo trae cada alumno, no hay material de uso colectivo en la clase.</SPAN></SPAN></DIV><DIV STYLE="text-align:left;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Sans Serif Collection';"/></SPAN></DIV><DIV STYLE="text-align:left;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Sans Serif Collection';"/></SPAN></DIV></BODY></HTML></div>
+htmlText_70538D44_6882_8110_4191_5854A72A1936.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:15px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:15px;font-family:'Sans Serif Collection';">En estos talleres se trabajarán distintas técnicas: óleo, acuarela, acrílico, carboncillo, creación digital, etc. También se verá dibujo, introducción a las formas, bodegones, etc.</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:15px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:15px;font-family:'Sans Serif Collection';">Además, se realizarán actividades complementarias, como visitas a museos, exposiciones, pintura al aire libre, conferencias y mesas redondas, proyecciones de películas y documentales.</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:15px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:15px;font-family:'Sans Serif Collection';">El material de pintura individual lo trae cada alumno, no hay material de uso colectivo en la clase.</SPAN></SPAN></DIV><DIV STYLE="text-align:left;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Sans Serif Collection';"/></SPAN></DIV><DIV STYLE="text-align:left;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Sans Serif Collection';"/></SPAN></DIV></BODY></HTML></div>
+htmlText_70235527_6883_8110_41B0_31A9F424ABA9.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:15px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:15px;font-family:'Sans Serif Collection';">En estos talleres se trabajarán distintas técnicas: óleo, acuarela, acrílico, carboncillo, creación digital, etc. También se verá dibujo, introducción a las formas, bodegones, etc.</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:15px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:15px;font-family:'Sans Serif Collection';">Además, se realizarán actividades complementarias, como visitas a museos, exposiciones, pintura al aire libre, conferencias y mesas redondas, proyecciones de películas y documentales.</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:15px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:15px;font-family:'Sans Serif Collection';">El material de pintura individual lo trae cada alumno, no hay material de uso colectivo en la clase.</SPAN></SPAN></DIV><DIV STYLE="text-align:left;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Sans Serif Collection';"/></SPAN></DIV><DIV STYLE="text-align:left;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Sans Serif Collection';"/></SPAN></DIV></BODY></HTML></div>
+htmlText_747A6901_6883_810F_41CD_06B735F335A0.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:15px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:15px;font-family:'Sans Serif Collection';">Espacio de aprendizaje activo orientado a despertar la curiosidad, el pensamiento</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:15px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:15px;font-family:'Sans Serif Collection';">crítico y el gusto por la experimentación. A través de actividades experimentales sencillas, debates guiados y análisis de casos, las personas participantes explorarán conceptos científicos relevantes en un entorno colaborativo, accesible y no academicista. El taller está pensado para adultos sin necesidad de formación científica previa, con el objetivo de fomentar la alfabetización científica y la confianza en el razonamiento basado en evidencias.</SPAN></SPAN></DIV><DIV STYLE="text-align:left;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Sans Serif Collection';"/></SPAN></DIV><DIV STYLE="text-align:left;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Sans Serif Collection';"/></SPAN></DIV><DIV STYLE="text-align:left;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Sans Serif Collection';"/></SPAN></DIV><DIV STYLE="text-align:left;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Sans Serif Collection';"/></SPAN></DIV><DIV STYLE="text-align:left;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-family:'Sans Serif Collection';"/></SPAN></DIV></BODY></HTML></div>
+htmlText_701DDA43_6886_8310_41D8_65B68BE4F8E7.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:16px;font-family:'Sans Serif Collection';">Taller en el que se impartirán las técnicas de grabado calcográfico, técnica Hayter, técnicas aditivas y plancha de fotopolímero.</SPAN></SPAN></DIV></BODY></HTML></div>
+
+### Título
+window_70503EE1_6882_8311_41A4_617654A1A5E6.title = Aula 13/19
+window_71D2BE30_6886_8374_41D3_22695E3BD79F.title = Cortometraje
+window_746B0384_687E_810B_41DA_19EFAE644033.title = Espacios de conferencias
+window_71AD6AFA_6882_80F6_41C9_C23A352FA803.title = Informática
+window_747BC901_6883_810F_41CD_89785A72A508.title = Laboratorio
+window_701C0A43_6886_8310_41C1_5B77A82EF477.title = Taller de Grabado
+window_7054DD44_6882_8110_41D3_768FF37688D4.title = Taller de Pintura
+window_7024F527_6883_8110_41CB_C4C04D182B1D.title = Taller de Pintura
+window_718B818B_688D_8110_41C9_70F91D399FD6.title = Taller de Pintura
+window_715D8FCF_68BE_812A_41A9_A0668D720F8C.title = Tipos de enseñanza
